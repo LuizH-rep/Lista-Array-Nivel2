@@ -1,0 +1,13 @@
+<script>
+    let alunos = [], medias = [];
+for (let i = 0; i < 7; i++) {
+    alunos[i] = prompt(`Nome do aluno ${i+1}:`);
+    medias[i] = parseFloat(prompt(`Média final de ${alunos[i]}:`));
+}
+let maior = Math.max(...medias), idxMaior = medias.indexOf(maior);
+console.log(`Maior média: ${alunos[idxMaior]} (${maior})`);
+for (let i = 0; i < 7; i++) {
+    if (medias[i] < 7) console.log(`${alunos[i]} precisa tirar ${(10 - medias[i]).toFixed(2)} no exame final`);
+}
+
+</script>

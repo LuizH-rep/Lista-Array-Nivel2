@@ -1,0 +1,13 @@
+<script>
+    let modelo = ["corola", "fusca", "gol", "palio", "vectra"]
+    let consumo = [2,3,1,4,3]
+
+    let eco = consumo.indexOf(Math.min(...consumo))
+    console.log(modelo[eco])
+    
+    for(let i = 0; i<modelo.length; i++){
+
+        console.log("Seu carro "+modelo[i]+"consome 1 litro a cada "+consumo[i]+" quilometros")
+
+    }
+</script>

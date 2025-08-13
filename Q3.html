@@ -1,0 +1,13 @@
+<script>
+    let numeros = [], primos = [];
+for (let i = 0; i < 9; i++) numeros[i] = parseInt(prompt(`Número ${i+1}:`));
+for (let i = 0; i < numeros.length; i++) {
+    let ehPrimo = numeros[i] > 1;
+    for (let j = 2; j <= Math.sqrt(numeros[i]); j++) {
+        if (numeros[i] % j === 0) { ehPrimo = false; break; }
+    }
+    if (ehPrimo) primos.push({valor: numeros[i], pos: i});
+}
+primos.forEach(p => console.log(`Primo ${p.valor} na posição ${p.pos}`));
+
+</script>

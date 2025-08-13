@@ -1,0 +1,15 @@
+<script>
+    let A = [], B = [];
+for (let i = 0; i < 20; i++) {
+    A[i] = prompt(`A[${i+1}]:`);
+    B[i] = prompt(`B[${i+1}]:`);
+}
+console.log("Antes:", A, B);
+for (let i = 0; i < 20; i++) {
+    let temp = A[i];
+    A[i] = B[19 - i];
+    B[19 - i] = temp;
+}
+console.log("Depois:", A, B);
+
+</script>

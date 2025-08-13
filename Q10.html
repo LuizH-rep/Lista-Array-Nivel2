@@ -1,0 +1,16 @@
+<script>
+    let vetor1 = [], vetor2 = [];
+for (let i = 0; i < 10; i++) vetor1[i] = parseInt(prompt(`Vetor1[${i+1}]:`));
+for (let i = 0; i < 5; i++) vetor2[i] = parseInt(prompt(`Vetor2[${i+1}]:`));
+for (let i = 0; i < vetor1.length; i++) {
+    let temDivisor = false;
+    console.log(`Número ${vetor1[i]}`);
+    for (let j = 0; j < vetor2.length; j++) {
+        if (vetor1[i] % vetor2[j] === 0) {
+            console.log(`Divisível por ${vetor2[j]} na posição ${j+1}`);
+            temDivisor = true;
+        }
+    }
+    if (!temDivisor) console.log("Não possui divisores no segundo vetor");
+}
+</script>

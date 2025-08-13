@@ -1,0 +1,22 @@
+<script>
+    let codigos = [], estoque = [];
+for (let i = 0; i < 10; i++) {
+    codigos[i] = parseInt(prompt(`Código produto ${i+1}:`));
+    estoque[i] = parseInt(prompt(`Estoque do produto ${codigos[i]}:`));
+}
+while (true) {
+    let cliente = parseInt(prompt("Código cliente (0 para sair):"));
+    if (cliente === 0) break;
+    let prod = parseInt(prompt("Código do produto:"));
+    let qtd = parseInt(prompt("Quantidade:"));
+    let idx = codigos.indexOf(prod);
+    if (idx === -1) console.log("Código inexistente");
+    else if (estoque[idx] < qtd) console.log("Não temos estoque suficiente dessa mercadoria");
+    else {
+        console.log("Pedido atendido. Obrigado e volte sempre");
+        estoque[idx] -= qtd;
+    }
+}
+for (let i = 0; i < 10; i++) console.log(`Produto ${codigos[i]} - Estoque: ${estoque[i]}`);
+
+</script>

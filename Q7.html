@@ -1,0 +1,17 @@
+<script>
+    let nomesP = [], codigosP = [], precos = [];
+for (let i = 0; i < 10; i++) {
+    nomesP[i] = prompt(`Nome produto ${i+1}:`);
+    codigosP[i] = parseInt(prompt(`Código de ${nomesP[i]}:`));
+    precos[i] = parseFloat(prompt(`Preço de ${nomesP[i]}:`));
+}
+for (let i = 0; i < 10; i++) {
+    let novoPreco = precos[i];
+    let codPar = codigosP[i] % 2 === 0, precoAlto = precos[i] > 1000;
+    if (codPar && precoAlto) novoPreco *= 1.2;
+    else if (codPar) novoPreco *= 1.15;
+    else if (precoAlto) novoPreco *= 1.10;
+    if (novoPreco !== precos[i]) console.log(`${nomesP[i]} - Código: ${codigosP[i]} - Preço: R$${precos[i].toFixed(2)} - Novo: R$${novoPreco.toFixed(2)}`);
+}
+
+</script>

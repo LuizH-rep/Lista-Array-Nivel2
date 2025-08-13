@@ -1,0 +1,17 @@
+<script>
+    let gabarito = [], alunos = [], notas = [];
+for (let i = 0; i < 8; i++) gabarito[i] = prompt(`Gabarito questão ${i+1}:`).toUpperCase();
+for (let i = 0; i < 10; i++) {
+    alunos[i] = prompt(`Número do aluno ${i+1}:`);
+    let acertos = 0;
+    for (let j = 0; j < 8; j++) {
+        let resp = prompt(`Resposta da questão ${j+1} do aluno ${alunos[i]}:`).toUpperCase();
+        if (resp === gabarito[j]) acertos++;
+    }
+    notas[i] = acertos;
+}
+for (let i = 0; i < 10; i++) console.log(`Aluno ${alunos[i]} - Nota: ${notas[i]}`);
+let aprovados = notas.filter(n => n >= 6).length;
+console.log(`% de aprovação: ${(aprovados / 10 * 100).toFixed(2)}%`);
+
+</script>
